@@ -41,6 +41,8 @@ Spawns mainly in Jungle Biomes and its sub-variants using the #is_jungle tag. Br
 
 **Note:** All Flowers and Wild Crops will also spawn in modded biomes as long as they use the respective biome tags.
 
+*** 
+
 ### Stove
 <img src="https://imgur.com/9QgIsTm.png" alt="stove" align="left" width="50" height="50" style="margin-right:20px;">
 
