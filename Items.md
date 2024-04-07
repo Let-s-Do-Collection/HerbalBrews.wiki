@@ -11,7 +11,7 @@ Teas are crafted in a Tea Kettle.
 
 
 <div align="center">
-  <img src="https://imgur.com/bHU1BiG.png" alt="display" width="500"/>
+  <img src="https://imgur.com/MQk4hxA.png" alt="display" width="500"/>
 </div>
 
 ***
@@ -31,6 +31,15 @@ Flasks are crafted in a Brewing Cauldron.
 <img src="https://imgur.com/q3OABcY.png" alt="silo" align="left" width="50" height="50" style="margin-right:20px;">
 
 Can be obtained by harvesting wild coffee.  Usable as seeds for Coffee Plants.
+
+<br>
+
+***
+
+### Lavender
+<img src="https://imgur.com/DhxqLdh.png" alt="silo" align="left" width="50" height="50" style="margin-right:20px;">
+
+Can be obtained by harvesting Lavender with shears. 
 
 <br>
 
