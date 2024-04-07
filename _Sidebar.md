@@ -7,4 +7,11 @@
   - [Brewing Cauldron](Blocks#Brewing-Cauldron)
 ### Items
   - [Items](Items#Tea)
+  - [Flasks](Items#Flasks)
+  - [Coffee Beans](Items#Coffee-Beans)
+  - [Tea Blossoms](Items#Tea-Blossoms)
+  - [Green Tea Leafs](Items#Green-Tea-Leafs)
+  - [Dried Green Tea](Items#Dried-Green-Tea)
+  - [Dried Black Tea](Items#Dried-Black-Tea)
+  - [Dried Oolong Tea](Items#Dried-Oolong-Tea)
 ### Effects
