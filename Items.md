@@ -81,4 +81,17 @@ Can be obtained by drying a Mixed Tea Leaf Block.
 
 ***
 
+### Completionist Banner
+<img src="https://imgur.com/nqCVtxb.png" alt="barrel" align="left" width="50" height="50" style="margin-right:20px;">
+The Completionist Banner is awarded to all players who have crafted all Tea Variants from the HerbalBrews Mod.
+
+<br>
+<br>
+
+**Note:** To receive the respective Advancements, you need all the items in your inventory at the same time.
+
+<br>
+<br>
+Thank you for playing HerbalBrews! ❤️
+
 
