@@ -1,11 +1,11 @@
 ### Tea
 <img src="https://imgur.com/a7owN3I.png" alt="silo" align="left" width="50" height="50" style="margin-right:20px;">
 
-The core of this mod: The various variations of tea.
+The core of this mod: The various types of tea.
 
 <br>
 
-Each tea offers a different effect. Some types of tea can be placed for decoration purposes. 
+Each tea offers a different effect. Some kinds of tea can be placed for decoration purposes. 
 
 Teas are crafted in a Tea Kettle.
 
@@ -57,7 +57,7 @@ Can be obtained by harvesting flowers with shears. Usable as seeds for Tea Plant
 ### Green Tea Leafs
 <img src="https://imgur.com/enZ1YYQ.png" alt="silo" align="left" width="50" height="50" style="margin-right:20px;">
 
-Can be obtained by harvesting flowers with shears. Usable as seeds for Tea Plants.
+Can be obtained by harvesting fully grown Tea Plants. Usable for crafting Green Tea Leaf Block.
 
 <br>
 
@@ -66,7 +66,7 @@ Can be obtained by harvesting flowers with shears. Usable as seeds for Tea Plant
 ### Dried Green Tea
 <img src="https://imgur.com/TjJkEjw.png" alt="silo" align="left" width="50" height="50" style="margin-right:20px;">
 
-Can be obtained by drying 9 Green Tea Leafs.
+Can be obtained by drying a Green Tea Leaf Block.
 
 <br>
 
@@ -75,7 +75,7 @@ Can be obtained by drying 9 Green Tea Leafs.
 ### Dried Black Tea
 <img src="https://imgur.com/uTbBV8s.png" alt="silo" align="left" width="50" height="50" style="margin-right:20px;">
 
-Can be obtained by drying a Green Tea Leaf Block.
+Can be obtained by drying a Dried Green Tea Leaf Block.
 
 <br>
 
