@@ -6,4 +6,5 @@
   - [Tea Kettle](Blocks#Tea-Kettle)
   - [Brewing Cauldron](Blocks#Brewing-Cauldron)
 ### Items
+  - [Items](Items#Tea)
 ### Effects
