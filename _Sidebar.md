@@ -16,5 +16,12 @@
   - [Dried Black Tea](Items#Dried-Black-Tea)
   - [Dried Oolong Tea](Items#Dried-Oolong-Tea)
   - [Completionist Banner](Items#Completionist-Banner)
-
 ### Effects
+  - [Balanced Effect](Effects#Balanced-Effect)
+  - [Revitalizing Effect](Effects#Revitalizing-Effect)
+  - [Renewal Effect](Effects#Renewal-Effect)
+  - [Fortune Effect](Effects#Fortune-Effect)
+  - [Poisonous Effect](Effects#Poisonous-Effect)
+  - [Excavation Effect](Effects#Excavation-Effect)
+  - [Tough Effect](Effects#Tough-Effect)
+
