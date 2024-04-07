@@ -9,6 +9,7 @@
   - [Tea](Items#Tea)
   - [Flasks](Items#Flasks)
   - [Coffee Beans](Items#Coffee-Beans)
+  - [Lavender Blossoms](Items#Lavender-Blossoms)
   - [Tea Blossoms](Items#Tea-Blossoms)
   - [Green Tea Leafs](Items#Green-Tea-Leafs)
   - [Dried Green Tea](Items#Dried-Green-Tea)
