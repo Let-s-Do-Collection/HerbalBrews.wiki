@@ -40,3 +40,56 @@ Spawns mainly in Jungle Biomes and its sub-variants using the #is_jungle tag. Br
 
 
 **Note:** All Flowers and Wild Crops will also spawn in modded biomes as long as they use the respective biome tags.
+
+### Stove
+<img src="https://imgur.com/9QgIsTm.png" alt="stove" align="left" width="50" height="50" style="margin-right:20px;">
+
+Used for heating up your Tea Kettle.
+
+<br>
+
+***
+
+### Tea Kettle
+<img src="https://imgur.com/6iGySwU.png" alt="stove" align="left" width="50" height="50" style="margin-right:20px;">
+
+The Tea Kettle is your primary crafting station for making Tea and Coffee.
+
+<br>
+
+**Usage**
+
+The Tea Kettle has 6 input slots for ingredients (top left), one container slot (middle), one output slot (middle right), and an indicator of whether it is on a hot (lit) surface. Like the Stove, it also offers a built-in recipe book that displays all available recipes and the ingredients required for them.
+
+Once you've placed the ingredients needed for the respective recipe into the corresponding input slots, it takes about 30 seconds for the crafting process to complete - the crafted item then appears in the output slot.
+To make the small cooking pot usable, it must be on a hot surface. You can recognize this both audiovisually in the game through rising smoke and cooking sounds, as well as visually in the GUI of the cooking pot: The fire changes from grayscale to colorful.
+
+<br>
+
+<div align="center">
+<img src="https://imgur.com/36dxRnq.png" alt="kettle" width="400"/>
+</div>
+
+***
+
+### Brewing Cauldron
+<img src="https://imgur.com/ZELstU4.png" alt="stove" align="left" width="50" height="50" style="margin-right:20px;">
+
+The Brewing Cauldron is your primary crafting station for making Flasks and Potions.
+
+<br>
+
+**Usage**
+
+The Brewing Cauldron has 4 input slots for ingredients (top left), one container slot (middle), one output slot (middle right). Like the Stove, it also offers a built-in recipe book that displays all available recipes and the ingredients required for them.
+
+Once you've placed the ingredients needed for the respective recipe into the corresponding input slots, it takes about 45 seconds for the crafting process to complete - the crafted item then appears in the output slot.
+
+<br>
+
+<div align="center">
+<img src="https://imgur.com/LBv2X4g.png" alt="kettle" width="400"/>
+</div>
+
+***
+
