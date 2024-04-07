@@ -9,12 +9,12 @@ Spawns mainly in Jungle Biomes and its sub-variants using the #is_jungle tag. Hi
 <br>
 
 **Lavender**
-Spawns mainly in mountainous Biomes using the #is_hills and #is_mountain tag. Lavender can be used as a decorative element. When you break it while holding a Shear you will get Lavender Blossoms which is needed for crafting Lavender Tea.
+Spawns mainly in mountainous Biomes using the #is_hills and #is_mountain tags. Lavender can be used as a decorative element. When you break it with Shears you will get Lavender Blossoms which is needed for crafting Lavender Tea.
 
 
 <br>
 
-**Wild Coffe**
+**Wild Coffee**
 Spawns mainly in Jungle Biomes and its sub-variants using the #is_jungle tag. Break it to get Coffee Beans. 
 
 <br>
@@ -61,7 +61,7 @@ The Tea Kettle is your primary crafting station for making Tea and Coffee.
 
 **Usage**
 
-The Tea Kettle has 6 input slots for ingredients (top left), one container slot (middle), one output slot (middle right), and an indicator of whether it is on a hot (lit) surface. Like the Stove, it also offers a built-in recipe book that displays all available recipes and the ingredients required for them.
+The Tea Kettle has 6 input slots for ingredients (top left), one output slot (middle right), and an indicator of whether it is on a hot (lit) surface. Like the Stove, it also offers a built-in recipe book that displays all available recipes and the ingredients required for them.
 
 Once you've placed the ingredients needed for the respective recipe into the corresponding input slots, it takes about 30 seconds for the crafting process to complete - the crafted item then appears in the output slot.
 To make the small cooking pot usable, it must be on a hot surface. You can recognize this both audiovisually in the game through rising smoke and cooking sounds, as well as visually in the GUI of the cooking pot: The fire changes from grayscale to colorful.
@@ -83,7 +83,7 @@ The Brewing Cauldron is your primary crafting station for making Flasks and Poti
 
 **Usage**
 
-The Brewing Cauldron has 4 input slots for ingredients (top left), one container slot (middle), one output slot (middle right). Like the Stove, it also offers a built-in recipe book that displays all available recipes and the ingredients required for them.
+The Brewing Cauldron has 4 input slots for ingredients (top left), one container slot (middle), and one output slot (middle right). Like the Stove, it also offers a built-in recipe book that displays all available recipes and the ingredients required for them.
 
 Once you've placed the ingredients needed for the respective recipe into the corresponding input slots, it takes about 45 seconds for the crafting process to complete - the crafted item then appears in the output slot.
 
