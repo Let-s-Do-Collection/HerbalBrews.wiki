@@ -6,7 +6,7 @@
   - [Tea Kettle](Blocks#Tea-Kettle)
   - [Brewing Cauldron](Blocks#Brewing-Cauldron)
 ### Items
-  - [Items](Items#Tea)
+  - [Tea](Items#Tea)
   - [Flasks](Items#Flasks)
   - [Coffee Beans](Items#Coffee-Beans)
   - [Tea Blossoms](Items#Tea-Blossoms)
@@ -14,4 +14,6 @@
   - [Dried Green Tea](Items#Dried-Green-Tea)
   - [Dried Black Tea](Items#Dried-Black-Tea)
   - [Dried Oolong Tea](Items#Dried-Oolong-Tea)
+  - [Completionist Banner](Items#Completionist-Banner)
+
 ### Effects
