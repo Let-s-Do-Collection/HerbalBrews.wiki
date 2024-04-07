@@ -5,8 +5,80 @@ The core of this mod: The various variations of tea.
 
 <br>
 
-Each tea offers a different effect. Some types of tea can be placed for decoration purposes. Tea is consumed.
+Each tea offers a different effect. Some types of tea can be placed for decoration purposes. 
+
+Teas are crafted in a Tea Kettle.
+
 
 <div align="center">
   <img src="https://imgur.com/bHU1BiG.png" alt="display" width="500"/>
 </div>
+
+***
+
+### Flasks
+<img src="https://imgur.com/RvIIccr.png" alt="silo" align="left" width="50" height="50" style="margin-right:20px;">
+
+Flasks behave similarly to Potions - they are drinkable and mainly provide bonuses to damage and armor. There are both small and large flasks; however, these only differ in the duration of the effect.
+
+Flasks are crafted in a Brewing Cauldron.
+
+<br>
+
+***
+
+### Coffee Beans
+<img src="https://imgur.com/q3OABcY.png" alt="silo" align="left" width="50" height="50" style="margin-right:20px;">
+
+Can be obtained by harvesting wild coffee.  Usable as seeds for Coffee Plants.
+
+<br>
+
+***
+
+### Tea Blossoms
+<img src="https://imgur.com/JPis9vA.png" alt="silo" align="left" width="50" height="50" style="margin-right:20px;">
+
+Can be obtained by harvesting flowers with shears. Usable as seeds for Tea Plants.
+
+<br>
+
+***
+
+### Green Tea Leafs
+<img src="https://imgur.com/enZ1YYQ.png" alt="silo" align="left" width="50" height="50" style="margin-right:20px;">
+
+Can be obtained by harvesting flowers with shears. Usable as seeds for Tea Plants.
+
+<br>
+
+***
+
+### Dried Green Tea
+<img src="https://imgur.com/TjJkEjw.png" alt="silo" align="left" width="50" height="50" style="margin-right:20px;">
+
+Can be obtained by drying 9 Green Tea Leafs.
+
+<br>
+
+***
+
+### Dried Black Tea
+<img src="https://imgur.com/uTbBV8s.png" alt="silo" align="left" width="50" height="50" style="margin-right:20px;">
+
+Can be obtained by drying a Green Tea Leaf Block.
+
+<br>
+
+***
+
+### Dried Oolong Tea
+<img src="https://imgur.com/6XbKCR3.png" alt="silo" align="left" width="50" height="50" style="margin-right:20px;">
+
+Can be obtained by drying a Mixed Tea Leaf Block.
+
+<br>
+
+***
+
+
