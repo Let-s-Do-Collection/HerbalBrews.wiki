@@ -36,7 +36,7 @@ Can be obtained by harvesting wild coffee.  Usable as seeds for Coffee Plants.
 
 ***
 
-### Lavender
+### Lavender Blossom
 <img src="https://imgur.com/DhxqLdh.png" alt="silo" align="left" width="50" height="50" style="margin-right:20px;">
 
 Can be obtained by harvesting Lavender with shears. 
