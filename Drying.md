@@ -5,6 +5,7 @@ To obtain dried green, black, or oolong tea, you must process various ingredient
 <br>
 <br>
 
+**Example**
 For dried green tea, you need 9 tea leaves. Combine these into a block, wait for the drying time, destroy the block, and receive dried green tea. You can then use this to make a green tea block to process it further into black tea or use it directly for a wide selection of tea.
 
 <br>
