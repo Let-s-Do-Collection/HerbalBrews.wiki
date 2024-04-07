@@ -1,5 +1,5 @@
 ### Drying
-  - [How to Dry Tea](Drying#Drying-Blocks)
+  - [How to Dry](Drying#Drying-Blocks)
 ### Blocks
   - [Flowers & Wild Crops](Blocks#Flowers-and-Wild-Crops)
   - [Stove](Blocks#Stove)
