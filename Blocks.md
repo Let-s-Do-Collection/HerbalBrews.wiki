@@ -25,7 +25,7 @@ Spawns mainly in Savanna Biomes and its sub-variants using the #is_savanna tag. 
 <br>
 
 **Wild Yerba Mate**
-Spawns mainly in mountainous Biomes using the #is_hills and #is_mountain tags. Lavender can be used as a decorative element. When you break it with Shears you will get Lavender Blossoms which is needed for crafting Lavender Tea.
+Spawns mainly in mountainous Biomes using the #is_hills and #is_mountain tags. Break it to get Yerba Mate Leafs.
 
 <br>
 
