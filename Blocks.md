@@ -11,7 +11,7 @@ Spawns mainly in Jungle Biomes and its sub-variants using the #is_jungle tag. Hi
 **Lavender**
 Spawns mainly in mountainous Biomes using the #is_hills and #is_mountain tags. Lavender can be used as a decorative element. When you break it with Shears you will get Lavender Blossoms which is needed for crafting Lavender Tea.
 
-_Note: Lavender and Hibiscus can be multiplied by using Bone Mean on them_
+_Note: Lavender and Hibiscus can be multiplied by using Bone Meal on them_
 
 <br>
 
